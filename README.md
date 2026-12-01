@@ -4,7 +4,7 @@ A 6-page Power BI report built on airline passenger, booking, route and aircraft
 
 By Sharath Arkasali (PGPM Analytics) | [LinkedIn](https://www.linkedin.com/in/sharath-arkasali) | [GitHub Profile](https://github.com/appusharath6190-jpg?tab=repositories) | [This Project Repository](https://github.com/appusharath6190-jpg/Airline-Operations-PowerBI-Dashboard)
 
-You can download the report here: [Download the Power BI Dashboard (.pbix)](PASTE_GOOGLE_DRIVE_SHARE_LINK_HERE)
+You can download the report here: [Download the Power BI Dashboard (.pbix)](https://github.com/appusharath6190-jpg/Airline-Operations-PowerBI-Dashboard/blob/main/Airline_Operations_Dashboard.pbix)
 
 ## The problem
 
